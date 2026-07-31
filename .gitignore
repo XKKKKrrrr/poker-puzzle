@@ -1,0 +1,11 @@
+build*/
+staging/
+output/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyd
+*.dll
+*.exe
+*.so
+*.dylib

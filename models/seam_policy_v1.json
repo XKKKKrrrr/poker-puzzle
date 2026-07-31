@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "kind": "contextual_bandit_edge_cost",
+  "training": {
+    "generated_images": 400,
+    "card_width_mm": 87.0,
+    "card_height_mm": 57.0,
+    "train_groups": 1199,
+    "validation_groups": 300,
+    "validation_split": "seed_mod_5_equals_0",
+    "epochs": 160
+  },
+  "features": [
+    "weighted_lab_depth_0_5",
+    "weighted_lab_depth_1_5",
+    "weighted_lab_depth_3_0",
+    "weighted_lab_depth_6_0",
+    "plain_lab_depth_0_5",
+    "plain_lab_depth_1_5",
+    "plain_lab_depth_3_0",
+    "plain_lab_depth_6_0",
+    "normal_gradient_error",
+    "tangent_gradient_error"
+  ],
+  "runtime_weights": [
+    0.021763503087798543,
+    0.0,
+    0.0,
+    0.042676866758094893,
+    0.4651382159788397,
+    0.0,
+    0.0,
+    0.0016160051339982324,
+    0.46880540904126866,
+    0.0
+  ],
+  "baseline_validation": {
+    "top1": 0.08333333333333333,
+    "top3": 0.18,
+    "mean_reciprocal_rank": 0.2051670989832616
+  },
+  "learned_validation": {
+    "top1": 0.44333333333333336,
+    "top3": 0.71,
+    "mean_reciprocal_rank": 0.6124537281890224
+  }
+}
